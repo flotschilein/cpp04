@@ -2,9 +2,12 @@
 #define DOG_HPP
 
 #include "Animal.hpp"
+#include "Brain.hpp"
 
 class Dog : public Animal
 {
+private:
+  Brain* brain;
 public:
   Dog();
   Dog(const Dog& other);
@@ -12,6 +15,8 @@ public:
   virtual ~Dog();
 
   void makeSound() const override;
+  void setIdea(uint8_t idk, const std::string& idea);
+  std::string getIdea(uint8_t idk) const;
 };
 
 #endif

@@ -1,7 +1,7 @@
 CPP      := c++
 CPPFLAGS := -Wall -Wextra -Werror -std=c++17
 
-SRCS := main.cpp Cat.cpp Dog.cpp Animal.cpp WrongAnimal.cpp WrongCat.cpp
+SRCS := main.cpp Cat.cpp Dog.cpp Animal.cpp WrongAnimal.cpp WrongCat.cpp Brain.cpp
 OBJS := $(SRCS:.cpp=.o)
 NAME := zoo
 

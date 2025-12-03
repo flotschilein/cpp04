@@ -29,3 +29,14 @@ void Dog::makeSound() const
 {
   std::cout << "Dog: Bark!" << '\n' << std::flush;
 }
+
+void Dog::setIdea(u_int8_t idx, const std::string& idea){
+  if (idx >= 0 && idx < 100)
+    brain->ideas[idx] = idea;
+}
+
+std::string Dog::getIdea(uint8_t idx) const{
+  if (idx >= 0 && idx < 100)
+    return brain->ideas[idx];
+  return "";
+}
