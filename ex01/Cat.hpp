@@ -3,6 +3,8 @@
 
 #include "Animal.hpp"
 #include "Brain.hpp"
+#include <cstdint>
+
 
 class Cat : public Animal
 {
@@ -15,8 +17,8 @@ public:
   virtual ~Cat();
 
   void makeSound() const override;
-  void setIdea(uint8_t idk, const std::string& idea);
-  std::string getIdea(uint8_t idk) const;
+  void setIdea(int8_t idx, const std::string& idea);
+  std::string getIdea(int8_t idx) const;
 };
 
 #endif

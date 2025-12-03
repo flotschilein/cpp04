@@ -2,6 +2,8 @@
 #define ANIMAL_HPP
 
 #include <string>
+#include <cstdint>
+
 class Animal
 {
 protected:
