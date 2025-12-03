@@ -2,9 +2,12 @@
 #define CAT_HPP
 
 #include "Animal.hpp"
+#include "Brain.hpp"
 
 class Cat : public Animal
 {
+private:
+  Brain* brain;
 public:
   Cat();
   Cat(const Cat& other);
@@ -12,6 +15,8 @@ public:
   virtual ~Cat();
 
   void makeSound() const override;
+  void setIdea(uint8_t idk, const std::string& idea);
+  std::string getIdea(uint8_t idk) const;
 };
 
 #endif
