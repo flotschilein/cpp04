@@ -21,8 +21,7 @@ MateriaSource::~MateriaSource(){
 }
 
 
-MateriaSource & MateriaSource::operator=(MateriaSource const & other)
-{
+MateriaSource & MateriaSource::operator=(MateriaSource const & other){
   if (this != &other)
   {
     for (u_int8_t i = 0; i < 4; i++)
@@ -35,4 +34,26 @@ MateriaSource & MateriaSource::operator=(MateriaSource const & other)
     }
   }
   return *this;
+}
+
+void MateriaSource::learnMateria(AMateria* m){
+  if (!m)
+    return;
+  for (u_int8_t i = 0; i < 4; i++)
+  {
+    if (learned[i] == 0)
+    {
+      learned[i] = m->clone();
+      return;
+    }
+  }
+}
+
+AMateria* MateriaSource::createMateria(std::string const & type){
+  for (u_int8_t i = 0; i < 4; i++)
+  {
+    if (learned[i] && learned[i]->getType() == type)
+      return learned[i]->clone();
+  }
+  return 0;
 }
