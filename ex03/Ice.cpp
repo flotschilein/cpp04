@@ -19,3 +19,7 @@ Ice & Ice::operator=(Ice const & other){
 AMateria* Ice::clone() const{
   return new Ice(*this);
 }
+
+void Ice::use(ICharacter & target){
+  std::cout << "* shoots an ice bolt at " << target.getName() << ' ' << '*' << '\n' << std::flush;
+}

@@ -2,6 +2,7 @@
 #define ICE_HPP
 
 #include "AMateria.hpp"
+#include "ICharacter.hpp"
 
 class Ice : public AMateria
 {
@@ -13,6 +14,7 @@ public:
   Ice & operator=(Ice const & other);
 
   virtual AMateria* clone() const;
+  virtual void use(ICharacter & target);
 };
 
 #endif
