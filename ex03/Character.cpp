@@ -1,4 +1,5 @@
 #include "Character.hpp"
+#include "AMateria.hpp"
 
 Character::Character(std::string const & name) : name(name){
   for (u_int8_t i = 0; i < 4; i++)
