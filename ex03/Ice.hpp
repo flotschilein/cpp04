@@ -10,7 +10,7 @@ public:
   Ice(Ice const & src);
   virtual ~Ice();
 
-  Ice & operator=(Ice const & rhs);
+  Ice & operator=(Ice const & other);
 
   virtual AMateria* clone() const;
 };
