@@ -48,7 +48,7 @@ int main()
   std::cout << '\n' << "=== Deleting zoo via Animal* (virtual destructors expected) ===" << '\n' << std::flush;
   for (int i = 0; i < N; ++i)
     delete zoo[i];
-	
+
   std::cout << '\n' << "=== WrongAnimal non-virtual demo ===" << '\n' << std::flush;
   const WrongAnimal* wrongBase = new WrongAnimal();
   const WrongAnimal* wrongCatAsBase = new WrongCat();

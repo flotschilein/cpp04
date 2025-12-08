@@ -17,7 +17,7 @@ int main()
   delete meta;
   delete i;
   delete j;
-  
+
   const WrongAnimal* wrongBase = new WrongAnimal();
   const WrongAnimal* wrongCatAsBase = new WrongCat();
   std::cout << "wrongCatAsBase type: " << wrongCatAsBase->getType() << std::endl;
