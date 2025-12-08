@@ -19,8 +19,8 @@ public:
 
     virtual std::string const & getName() const;
     virtual void equip(AMateria* m);
-    virtual void unequip(int16_t idx);
-    virtual void use(int16_t idx, ICharacter & target);
+    virtual void unequip(u_int8_t idx);
+    virtual void use(u_int8_t idx, ICharacter & target);
 };
 
 #endif
