@@ -7,7 +7,7 @@
 class MateriaSource : public IMateriaSource
 {
 private:
-  AMateria* _learned[4];
+  AMateria* learned[4];
 public:
   MateriaSource();
   MateriaSource(MateriaSource const & src);
