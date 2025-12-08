@@ -14,3 +14,25 @@ MateriaSource::MateriaSource(MateriaSource const & src){
       learned[i] = 0;
   }
 }
+
+MateriaSource::~MateriaSource(){
+  for (u_int8_t i = 0; i < 4; i++)
+    delete learned[i];
+}
+
+
+MateriaSource & MateriaSource::operator=(MateriaSource const & other)
+{
+  if (this != &other)
+  {
+    for (u_int8_t i = 0; i < 4; i++)
+    {
+      delete learned[i];
+      if (other.learned[i])
+        learned[i] = other.learned[i]->clone();
+      else
+        learned[i] = 0;
+    }
+  }
+  return *this;
+}
