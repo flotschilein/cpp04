@@ -1,0 +1,21 @@
+#include "Cure.hpp"
+#include <iostream>
+
+Cure::Cure() : AMateria("cure"){
+}
+
+Cure::Cure(Cure const & src) : AMateria(src){
+}
+
+Cure::~Cure(){
+}
+
+Cure & Cure::operator=(Cure const & other){
+  if (this != &other)
+    AMateria::operator=(other);
+  return *this;
+}
+
+AMateria* Cure::clone() const{
+  return new Cure(*this);
+}
