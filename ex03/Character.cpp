@@ -5,7 +5,7 @@ Character::Character(std::string const & name) : name(name){
     inv[i] = 0;
 }
 
-Character::Character(Character const & src) : name(src._name){
+Character::Character(Character const & src) : name(src.name){
   for (u_int8_t i = 0; i < 4; i++)
   {
     if (src.inv[i])
@@ -39,7 +39,7 @@ Character & Character::operator=(Character const & other){
 
 std::string const & Character::getName() const
 {
-    return _name;
+    return name;
 }
 
 void Character::equip(AMateria* m)
@@ -47,7 +47,7 @@ void Character::equip(AMateria* m)
   if (!m)
     return;
 
-  for (int i = 0; i < 4; i++)
+  for (u_int8_t i = 0; i < 4; i++)
   {
     if (inv[i] == 0)
     {
